@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lucca Planner</string>
+    <string name="title_activity_main">Lucca Planner</string>
+    <string name="package_name">com.nobuscimmia.luccaplanner</string>
+    <string name="custom_url_scheme">com.nobuscimmia.luccaplanner</string>
+</resources>

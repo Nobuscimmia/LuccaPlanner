@@ -1,0 +1,9 @@
+{
+  "appId": "com.nobuscimmia.luccaplanner",
+  "appName": "Lucca Planner",
+  "webDir": "www",
+  "android": { "backgroundColor": "#14110f" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#FF5A36" }
+  }
+}
